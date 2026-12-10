@@ -1,149 +1,64 @@
-<h1 align="center">Hi 👋, I'm Vicky Kumar</h1>
+# Hi 👋, I'm Vicky Kumar
 
-<h3 align="center">
-Founding Software Engineer | Rust | Backend & Systems | Security | Distributed Systems | AI
-</h3>
+### Senior Rust Backend Engineer
 
-<div align="center">
+**Axum · Tokio · SQLx · PostgreSQL · Multi-Tenant Enterprise SaaS**
 
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Rust+Backend+%26+Systems+Engineer;Distributed+Systems+%26+Concurrency;Security+%26+Zero-Trust+Architecture;High-Performance+Backend+Systems;AI+%26+Agentic+Systems;&center=true&width=850&height=45" />
+I design and build backends for business software. At CodeApto I work on procurement and warehouse platforms in Rust, covering data models, security, integrations and deployment. They are currently in pilot, with demo use by some clients.
 
-</div>
+I started in 2020 building websites for local businesses, and have spent the last 3 years building with Rust.
 
 ---
 
-# 👨‍💻 About Me
+## 🏗️ What I Build
 
-I’m a **Founding Software Engineer** with 4+ years of software engineering experience, focused on **backend engineering, systems programming, distributed systems, security, and AI-driven enterprise platforms**.
+The code for these products is private.
 
-I started my career building production applications with **JavaScript/TypeScript and React**, and expanded into backend and systems engineering with **Rust, Axum, Tokio, PostgreSQL, Redis, Linux, AWS, Docker, and Kubernetes**.
+### AptoFlow: procurement platform with an AI copilot
+- Approval matrix with multi-level chains for purchase requests, scoped delegation and separation of duties
+- Background workers on a transactional outbox for ERP delivery
+- MCP server, and AI agents that only propose changes; a person approves before anything is saved
 
-Today, my primary engineering direction is **Rust backend and systems engineering**, with a strong focus on **concurrency, asynchronous systems, networking, Linux, security, distributed systems, performance, and reliability**.
+### AptoPro: source-to-pay platform
+- RFQs, auctions, contracts, supplier onboarding and supplier portal
+- SAP- and Oracle-style ERP file exchange over SFTP, DocuSign and webhooks
 
-I also build **AI/Agentic enterprise platforms** where AI agents interact with APIs, tools, workflows, enterprise data, and human approval systems.
-
-I enjoy solving engineering problems where **correctness under concurrency, fault tolerance, security, scalability, and performance** matter.
-
----
-
-# 🧠 Core Engineering Skills
-
-### Rust & Systems Engineering
-`Rust` `Axum` `Tokio` `Async Rust` `Ownership` `Lifetimes` `Traits` `Generics` `Memory Safety` `Concurrency` `Threads` `Channels` `Atomics`
-
-### Backend Engineering
-`REST APIs` `API Design` `Modular Monoliths` `Microservices` `Background Workers` `Event-Driven Architecture` `Queues` `WebSockets` `Authentication` `Authorization`
-
-### Distributed Systems
-`Distributed Systems` `Idempotency` `Retries` `Backoff` `Backpressure` `Fault Tolerance` `Caching` `Consistency` `Message Processing` `Multi-Tenancy`
-
-### Security
-`Security Engineering` `Zero Trust` `TLS` `mTLS` `PKI` `OAuth2` `JWT` `RBAC` `ABAC` `Threat Modeling` `Secure API Design` `Network Security` `Linux Security`
-
-### Databases
-`PostgreSQL` `SQLx` `Redis` `Transactions` `MVCC` `Indexes` `Query Optimization` `JSONB` `Caching` `pgvector`
-
-### Cloud & Infrastructure
-`AWS` `Docker` `Kubernetes` `Terraform` `Linux` `CI/CD` `Observability` `OpenTelemetry` `Prometheus` `Grafana`
-
-### AI & Agentic Systems
-`Agentic AI` `AI Agents` `LLM Applications` `RAG` `LangGraph` `LangChain` `MCP` `AI Orchestration` `Enterprise Automation` `Human-in-the-Loop`
-
-### Frontend
-`JavaScript` `TypeScript` `React` `Next.js` `Vite` `Tailwind CSS`
+### AptoWMS: warehouse management system
+- Receiving, putaway, inventory, picking, packing, shipping and cycle counts
+- Configuration-driven warehouse engines and WebSocket notifications
 
 ---
 
-# 🏗️ What I Build
+## 🧰 Skills
 
-## 🏭 Enterprise WMS & Supply Chain Systems
+**Languages:** Rust, SQL, Python, TypeScript, JavaScript
 
-Building enterprise **Warehouse Management and Procurement platforms** using Rust and modern distributed architecture.
+**Backend:** Axum, Tokio, Tower, SQLx, REST APIs, WebSockets, transactional outbox, idempotency, background workers
 
-Focus areas:
+**Databases:** PostgreSQL (row-level security, advisory locks, SKIP LOCKED, JSONB, pgvector), Redis
 
-- Inventory and warehouse workflows
-- Transactional backend services
-- Multi-tenant architecture
-- Async workers and queues
-- Enterprise integrations
-- Reliability and observability
-- Concurrency-safe business workflows
+**Security:** RBAC, OIDC, SCIM, JWT, TOTP MFA, audit trails
 
-## 🤖 Agentic Procurement Platform
+**DevOps:** Linux, Docker, AWS, GitHub Actions, Prometheus, OpenTelemetry
 
-Building an AI-native procurement orchestration platform where **AI agents coordinate enterprise procurement workflows, APIs, ERP integrations, supplier systems, and human approvals**.
+**AI:** LangGraph, LangChain, MCP, RAG, human-in-the-loop design
 
-Focus areas:
-
-- Agent orchestration
-- Tool/API execution
-- Workflow automation
-- Enterprise integrations
-- Human-in-the-loop controls
-- Reliable agent execution
-- Observability and auditability
-
-## 🔐 Rust Systems & Security Engineering
-
-Building practical Rust projects around:
-
-- Concurrent and asynchronous systems
-- TCP/IP and networking
-- TLS and secure communication
-- Linux systems programming
-- Authentication and authorization
-- Zero Trust architecture
-- Security gateways
-- Distributed systems
-- Confidential computing concepts
+**Frontend:** React, Next.js, TypeScript
 
 ---
 
-# 🎯 Engineering Direction
+## 🌱 Currently Learning
 
-My current learning and engineering path:
-
-```
-Rust
-  ↓
-Memory Safety & Concurrency
-  ↓
-Async Systems & Tokio
-  ↓
-Networking & Linux
-  ↓
-Security Engineering
-  ↓
-Distributed Systems
-  ↓
-High-Performance Architecture
-  ↓
-AI / Agentic Infrastructure
-```
-
-I’m particularly interested in **Rust systems engineering, backend infrastructure, distributed systems, network security, Zero Trust, confidential computing, high-performance networking, and AI infrastructure**.
+Networking and Linux internals, TLS and mTLS, Kubernetes, and distributed systems.
 
 ---
 
-# 💼 Open To
+## 💼 Open To
 
-I’m interested in engineering opportunities involving:
+Rust Backend, Backend and Platform Engineering roles · Remote (Bengaluru, UTC+5:30)
 
-**Rust Software Engineering · Backend Engineering · Systems Engineering · Security Engineering · Distributed Systems · Cloud Security · Network Security · AI/Agentic Infrastructure**
+## 📫 Contact
 
----
-
-# 📫 Contact
-
-- 📧 Email: **hafijipurtech@gmail.com**
-- 💼 LinkedIn: https://linkedin.com/in/vicky-paswan
-- 🧑‍💻 GitHub: https://github.com/vicky-masai
-
----
-
-<div align="center">
-
-### Building secure, reliable and high-performance systems with Rust.
-
-</div>
+- Email: hajipurtech@gmail.com
+- LinkedIn: https://linkedin.com/in/vicky-paswan
+- Resume and portfolio: https://ap0t.com/docs/
